@@ -1,33 +1,77 @@
-Hi, I'm Valenstio 👋
----
-**📌About** <br>
-Hi, I'm Valenstio, also known as Lasiest. Im more Focused on WebGL(WebGPU) and Mobile game currently, but i also experience with VR Simulation and also Desktop 2D/3D Games, primarily im using the Unity game engine. I have created numerous projects for both professional and personal purposes.
+# Hi, I'm Valenstio 👋
 
-I am passionate about game development, particularly WebGL(WebGPU) and Mobile applications, i also experience in VR developemtn with a year of experience. My professional work often using Normal Programming but i also learn using GC2 for some of project to improve development speed. but personally i like Normal Programming Better. I also Experience with RestAPI Call to connect Unity with Backend.
-**📩Email** <br>
+**Unity Game Developer** · WebGL (WebGPU) · Mobile · VR Simulation · Desktop 2D/3D
+
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/VR-5C2D91?style=for-the-badge" alt="VR">
+  <img src="https://img.shields.io/badge/REST_API-0A66C2?style=for-the-badge" alt="REST API">
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL">
+</p>
+
+## 📌 About
+
+Hi, I'm Valenstio, also known as Lasiest. I currently focus on WebGL (WebGPU) and mobile games, and I also have experience with VR simulations and desktop 2D/3D games. I mainly work with the Unity game engine and have built many projects for both professional and personal purposes.
+
+I am passionate about game development, especially WebGL (WebGPU) and mobile applications, and I have a year of experience in VR development. In my professional work I mostly write the code myself, and on some projects I have also used Game Creator 2 (GC2) to speed up development, but I personally prefer writing code. I also connect Unity to backends through REST API and GraphQL.
+
+## 📩 Contact
+
 valenstiowiyogo@gmail.com
+
+## 🎮 Featured Projects
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="50%" align="center">ATLAS AI</th>
+      <th width="50%" align="center">Intern Simulator</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="GIF/AtlasAIGIF.gif" alt="ATLAS AI" width="100%">
+      </td>
+      <td align="center">
+        <img src="GIF/InternSimulatorGIF.gif" alt="Intern Simulator" width="100%">
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">ATLAS AI is an interactive 3D globe and map platform built for WebGL, where users explore the world through voice and text commands and watch narrated, cinematic stories that fly from the globe down to real-world 3D terrain. I built the system from start to finish: the overall architecture, the backend connection through GraphQL with an MVC structure (login, library, news, summary, weather, and data visualization), voice and text commands with speech-to-text and translation, globe and map navigation with markers, country polygons, and a map tile cache, the Timeline-based system for narrated news and history sequences, cinematic crowd and formation systems, the Space feature with live ISS tracking, the media player, and the bridge to the React web app. I also served as an interim project manager, coordinating a team of three people.</td>
+      <td valign="top">Intern Simulator is a 3D office simulation game where the player goes through a 15-day internship, split into 3 phases of 5 days, moving to a bigger office after each boss evaluation. Every day brings tasks played as minigames: fixing cables, completing sentences, finding differences in documents, and sorting emails, getting harder each phase. My contributions to this project include developing the character customization, the day and phase cycle, the task system and all four minigames, the NPC dialogue system with emotes, the three-slot save system, the online leaderboard with offline cache, the loading screen, and the ending cutscene with Good, Normal, and Bad endings.</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://drive.google.com/drive/folders/196yKomL1anlEGdrVgS-r5mJU4m-u5QUT?usp=drive_link">More about this project</a></td>
+      <td align="center"><a href="https://drive.google.com/drive/folders/1DtvNgh0ynPDfzR85x3UfKrJu8h9hkIKG?usp=drive_link">More about this project</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <br>
 
 <table width="100%">
   <thead>
     <tr>
-      <th width="50%" align="center"><a>Welding Simulation</a></th>
-      <th width="50%" align="center"><a>Nursery Simulation</a></th>
+      <th width="50%" align="center">Welding Simulation</th>
+      <th width="50%" align="center">Nursery Simulation</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">
-        <img src="https://github.com/lasiest/lasiest/blob/main/GIF/WeldingSimulationGIF.gif" alt="1" style="width:100%;height:auto;">
+        <img src="GIF/WeldingSimulationGIF.gif" alt="Welding Simulation" width="100%">
       </td>
       <td align="center">
-        <img src="https://github.com/lasiest/lasiest/blob/main/GIF/NurserySimulationGIF.gif" alt="2" style="width:100%;height:auto;">
+        <img src="GIF/NurserySimulationGIF.gif" alt="Nursery Simulation" width="100%">
       </td>
     </tr>
     <tr>
-      <td valign="text-top">Welding Simulation is a project designed to train players in the various aspects of welding, including using the welding machine, managing airflow and electricity, and performing welding activities. My contributions to this project include developing the core welding mechanics, such as the welding machine and welding process features. Additionally, I implemented data collection for welding parameters, including weld angle and welding speed.</td>
-      <td valign="text-top">Nursery Simulation is a project designed to train players in nursery tasks, including collecting items from shelves, checking patient conditions, changing bandages, and using a tablet to ensure all steps are completed correctly. My contributions to this project include developing the task system, implementing features such as the trolley and tablet, creating interactive environment elements like curtains and blankets, designing some of the items used for patient check-ups, and managing the overall game flow.</td>
+      <td valign="top">Welding Simulation is a project designed to train players in the various aspects of welding, including using the welding machine, managing airflow and electricity, and performing welding activities. My contributions to this project include developing the core welding mechanics, such as the welding machine and welding process features. Additionally, I implemented data collection for welding parameters, including weld angle and welding speed.</td>
+      <td valign="top">Nursery Simulation is a project designed to train players in nursery tasks, including collecting items from shelves, checking patient conditions, changing bandages, and using a tablet to ensure all steps are completed correctly. My contributions to this project include developing the task system, implementing features such as the trolley and tablet, creating interactive environment elements like curtains and blankets, designing some of the items used for patient check-ups, and managing the overall game flow.</td>
     </tr>
     <tr>
       <td align="center"><a href="https://drive.google.com/file/d/1H88DSGpED-fo98rluK1p5r2hEU-h7c_6/view?usp=drive_link">More about this project</a></td>
@@ -41,22 +85,22 @@ valenstiowiyogo@gmail.com
 <table width="100%">
   <thead>
     <tr>
-      <th width="50%" align="center"><a>ModengGO</a></th>
-      <th width="50%" align="center"><a>Goblin Tavern Mobile</a></th>
+      <th width="50%" align="center">ModengGO</th>
+      <th width="50%" align="center">Goblin Tavern Mobile</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">
-        <img src="https://github.com/lasiest/lasiest/blob/main/GIF/ModengGoGIF.gif" alt="5" style="width:100%;height:auto;">
+        <img src="GIF/ModengGoGIF.gif" alt="ModengGO" width="100%">
       </td>
       <td align="center">
-        <img src="https://github.com/lasiest/lasiest/blob/main/GIF/GoblinTavernMobileGIF.gif" alt="6" style="width:100%;height:auto;">
+        <img src="GIF/GoblinTavernMobileGIF.gif" alt="Goblin Tavern Mobile" width="100%">
       </td>
     </tr>
     <tr>
-      <td valign="text-top">ModengGO is Idle RougeLike Game which is have Shop System, Leveling System, Equipment System, and Also Lot of Skill in the Gameplay, Event is run is Randomized based on Map, Which makes it more Randomized, the Skill also Randomized Each Run making the Game doesnt feel repetitive. This Game also already integrated with Google Play Account and the Data is saved accross session.</td>
-      <td valign="text-top">Goblin Tavern Mobile is Idle Adventure Game Where the Player can Summon Hero, level up the hero, and use them to do some Adventuring and then got resource from there. The Resource can be used to improve the base, summon other heroes, and also level heroes based on the resource obtained</td>
+      <td valign="top">ModengGO is an idle roguelike game with a shop system, leveling system, equipment system, and many skills in the gameplay. Events are randomized based on the map, and skills are randomized on each run, so the game does not feel repetitive. The game is also integrated with Google Play accounts, and player data is saved across sessions.</td>
+      <td valign="top">Goblin Tavern Mobile is an idle adventure game where the player summons heroes, levels them up, and sends them on adventures to gather resources. The resources are used to improve the base, summon more heroes, and level up heroes.</td>
     </tr>
     <tr>
       <td align="center"><a href="https://drive.google.com/file/d/1fBHweY_k8HqrT8zKAKm3VlqoDMyd4_qa/view?usp=sharing">More about this project</a></td>
@@ -70,22 +114,22 @@ valenstiowiyogo@gmail.com
 <table width="100%">
   <thead>
     <tr>
-      <th width="50%" align="center"><a>Animal Traffic Jam</a></th>
-      <th width="50%" align="center"><a>Pneumatiphobia</a></th>
+      <th width="50%" align="center">Animal Traffic Jam</th>
+      <th width="50%" align="center">Pneumatiphobia</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">
-        <img src="https://github.com/lasiest/lasiest/blob/main/GIF/AnimalTrafficJamGIF.gif" alt="1" style="width:100%;height:auto;">
+        <img src="GIF/AnimalTrafficJamGIF.gif" alt="Animal Traffic Jam" width="100%">
       </td>
       <td align="center">
-        <img src="https://github.com/lasiest/lasiest/blob/main/GIF/PneumatiphobiaGIF.gif" alt="2" style="width:100%;height:auto;">
+        <img src="GIF/PneumatiphobiaGIF.gif" alt="Pneumatiphobia" width="100%">
       </td>
     </tr>
     <tr>
-      <td valign="text-top">Animal Traffic Jam is a university project centered on rescuing animals from illegal sellers. My contributions include developing core mechanics such as enemy behavior, power-ups, the shop system, and overall game flow. Additionally, I served as one of the game designers, contributing to the conceptualization and design of Animal Traffic Jam.</td>
-      <td valign="text-top">Pneumatiphobia is a horror puzzle game where the player must find her missing friends. My contributions to this project include developing the movement mechanics, dialogue system, pushable object feature, pressure plate mechanics, and managing the game flow, including the restart and pause buttons.</td>
+      <td valign="top">Animal Traffic Jam is a university project centered on rescuing animals from illegal sellers. My contributions include developing core mechanics such as enemy behavior, power-ups, the shop system, and overall game flow. Additionally, I served as one of the game designers, contributing to the conceptualization and design of Animal Traffic Jam.</td>
+      <td valign="top">Pneumatiphobia is a horror puzzle game where the player must find her missing friends. My contributions to this project include developing the movement mechanics, dialogue system, pushable object feature, pressure plate mechanics, and managing the game flow, including the restart and pause buttons.</td>
     </tr>
     <tr>
       <td align="center"><a href="https://vanilla-cap-studio.itch.io/animal-traffic-jam">More about this project</a></td>
@@ -93,5 +137,3 @@ valenstiowiyogo@gmail.com
     </tr>
   </tbody>
 </table>
-
-<br>
