@@ -1,10 +1,12 @@
 # Hi, I'm Valenstio 👋
 
-**Unity Game Developer** · WebGL (WebGPU) · Mobile · VR Simulation · Desktop 2D/3D
+**Unity Game Developer** · WebGL (WebGPU) · Mobile · VR Simulation · Desktop 2D/3D · Roblox (Luau)
 
 <p>
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox">
+  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=lua&logoColor=white" alt="Luau">
   <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/VR-5C2D91?style=for-the-badge" alt="VR">
@@ -16,7 +18,7 @@
 
 Hi, I'm Valenstio, also known as Lasiest. I currently focus on WebGL (WebGPU) and mobile games, and I also have experience with VR simulations and desktop 2D/3D games. I mainly work with the Unity game engine and have built many projects for both professional and personal purposes.
 
-I am passionate about game development, especially WebGL (WebGPU) and mobile applications, and I have a year of experience in VR development. In my professional work I mostly write the code myself, and on some projects I have also used Game Creator 2 (GC2) to speed up development, but I personally prefer writing code. I also connect Unity to backends through REST API and GraphQL.
+I am passionate about game development, especially WebGL (WebGPU) and mobile applications, and I have a year of experience in VR development. In my professional work I mostly write the code myself, and on some projects I have also used Game Creator 2 (GC2) to speed up development, but I personally prefer writing code. I also connect Unity to backends through REST API and GraphQL. Outside Unity, I build Roblox games with Luau, and my game Tame An Animal is live on Roblox.
 
 ## 📩 Contact
 
@@ -134,6 +136,27 @@ valenstiowiyogo@gmail.com
     <tr>
       <td align="center"><a href="https://vanilla-cap-studio.itch.io/animal-traffic-jam">More about this project</a></td>
       <td align="center"><a href="https://bgdc.itch.io/pneumatiphobia">More about this project</a></td>
+    </tr>
+  </tbody>
+</table>
+
+## 🧱 Roblox Projects
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th colspan="2" align="center">Tame An Animal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" align="center">
+        <img src="GIF/TameAnAnimalGIF.gif" alt="Tame An Animal" width="100%">
+      </td>
+      <td width="50%" valign="top">Tame An Animal is a multiplayer pet-collection game published on Roblox. Players battle wild animals with their pet army, weaken them, and throw bait to tame them, then train under a waterfall to survive the Air Pressure of five worlds and fight bosses that only one player in the arena can tame. Tamed and hatched animals roll sizes from Big to Monstrous and rare mutations, shown with "1 in N" odds. I built it in Roblox Studio with Luau on a server-authoritative architecture, including the pet army that follows the player, gathers resources, and fights, the taming and boss arena systems, the Den that earns Coins even while offline, egg hatching, the Pet Shop and Combiner, the Pet Index, DataStore saves, daily rewards and quests, Robux purchases, leaderboards, and the intro cutscene and tutorial.</td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><a href="https://www.roblox.com/games/113322134169898">Play on Roblox</a></td>
     </tr>
   </tbody>
 </table>
